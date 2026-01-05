@@ -1,0 +1,84 @@
+//
+//  Config.swift
+//  StreetBeats
+//
+//  App configuration management
+//  Supports Staging and Production only
+//
+//  SETUP INSTRUCTIONS:
+//  1. Copy this file and rename it to Config.swift
+//  2. Replace the placeholder values with your actual API keys
+//  3. Never commit Config.swift to version control
+//
+
+import Foundation
+
+enum Config {
+    // MARK: - API Keys
+    struct Keys {
+        // ============================================
+        // STRIPE API KEY - Replace with your own key
+        // Get this from https://dashboard.stripe.com/test/apikeys
+        // ============================================
+        private static let STRIPE_KEY = "pk_test_YOUR_STRIPE_PUBLISHABLE_KEY_HERE"
+        
+        /// Stripe Publishable Key
+        static var stripePublishableKey: String {
+            // Check if key is configured (not placeholder)
+            if !STRIPE_KEY.contains("YOUR_") {
+                return STRIPE_KEY
+            }
+            
+            // Fallback: check environment variable
+            if let key = ProcessInfo.processInfo.environment["STRIPE_PUBLISHABLE_KEY"],
+               !key.isEmpty {
+                return key
+            }
+            
+            print("WARNING: Stripe publishable key not configured!")
+            print("   Replace the placeholder in Config.swift with your actual key")
+            return ""
+        }
+        
+        static var firebaseProjectId: String {
+            switch AppEnvironment.current {
+            case .staging:
+                return "your-firebase-project-dev"
+            case .production:
+                return "your-firebase-project-prod"
+            }
+        }
+    }
+    
+    // MARK: - URLs
+    struct URLs {
+        static var baseURL: String {
+            switch AppEnvironment.current {
+            case .staging:
+                return "https://staging-api.yourapp.com"
+            case .production:
+                return "https://api.yourapp.com"
+            }
+        }
+        
+        static var termsOfServiceURL: String {
+            return "https://yourapp.com/terms"
+        }
+        
+        static var privacyPolicyURL: String {
+            return "https://yourapp.com/privacy"
+        }
+    }
+    
+    // MARK: - Feature Flags
+    struct Features {
+        static var isPaymentEnabled: Bool {
+            // Only enable if Stripe key is configured
+            return !Keys.stripePublishableKey.isEmpty
+        }
+        
+        static var isLiveStreamingEnabled: Bool {
+            return false  // Coming in future release
+        }
+    }
+}

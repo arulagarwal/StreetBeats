@@ -1,0 +1,101 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
+xcuserdata/
+
+## Obj-C/Swift specific
+*.hmap
+
+## App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+# Pods/
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# IDE - VSCode
+.vscode/
+
+# IDE - JetBrains
+.idea/
+*.iml
+
+# Derived Data
+DerivedData/
+
+# Build generated
+build/
+
+# ===========================================
+# SENSITIVE FILES - DO NOT COMMIT
+# ===========================================
+
+# Secrets and API Keys
+Secrets.xcconfig
+*.xcconfig
+!*.xcconfig.example
+Secrets.plist
+!Secrets.plist.example
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# Firebase Configuration (contains API keys)
+GoogleService-Info.plist
+.firebaserc
+
+# iOS App Configuration with API Keys
+StreetBeats/App/Configuration/Config.swift
+!StreetBeats/App/Configuration/Config.swift.example
+
+# Local Server with API Keys
+LocalServer/server.js
+!LocalServer/server.example.js
+
+# Node modules
+node_modules/
+
+# Debug logs
+*.log
+npm-debug.log*

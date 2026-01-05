@@ -1,0 +1,536 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		49F3CD4B2EC579F000BD3621 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 49F3CD4A2EC579F000BD3621 /* FirebaseAuth */; };
+		49F3CD4D2EC579F000BD3621 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 49F3CD4C2EC579F000BD3621 /* FirebaseFirestore */; };
+		49F3CD4F2EC579F000BD3621 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 49F3CD4E2EC579F000BD3621 /* FirebaseStorage */; };
+		49F3CD522EC57A6400BD3621 /* StripePaymentSheet in Frameworks */ = {isa = PBXBuildFile; productRef = 49F3CD512EC57A6400BD3621 /* StripePaymentSheet */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		49F3CCE32EC4FC1A00BD3621 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4956C43A2EC4522D00E649D6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4956C4412EC4522D00E649D6;
+			remoteInfo = StreetBeats;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4956C4422EC4522D00E649D6 /* StreetBeats.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StreetBeats.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49F3CCDF2EC4FC1A00BD3621 /* StreetBeatsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StreetBeatsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4956C4442EC4522D00E649D6 /* StreetBeats */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = StreetBeats;
+			sourceTree = "<group>";
+		};
+		49F3CCE02EC4FC1A00BD3621 /* StreetBeatsTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = StreetBeatsTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4956C43F2EC4522D00E649D6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49F3CD522EC57A6400BD3621 /* StripePaymentSheet in Frameworks */,
+				49F3CD4B2EC579F000BD3621 /* FirebaseAuth in Frameworks */,
+				49F3CD4D2EC579F000BD3621 /* FirebaseFirestore in Frameworks */,
+				49F3CD4F2EC579F000BD3621 /* FirebaseStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49F3CCDC2EC4FC1A00BD3621 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4956C4392EC4522D00E649D6 = {
+			isa = PBXGroup;
+			children = (
+				4956C4442EC4522D00E649D6 /* StreetBeats */,
+				49F3CCE02EC4FC1A00BD3621 /* StreetBeatsTests */,
+				4956C4432EC4522D00E649D6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4956C4432EC4522D00E649D6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4956C4422EC4522D00E649D6 /* StreetBeats.app */,
+				49F3CCDF2EC4FC1A00BD3621 /* StreetBeatsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4956C4412EC4522D00E649D6 /* StreetBeats */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4956C44D2EC4522E00E649D6 /* Build configuration list for PBXNativeTarget "StreetBeats" */;
+			buildPhases = (
+				4956C43E2EC4522D00E649D6 /* Sources */,
+				4956C43F2EC4522D00E649D6 /* Frameworks */,
+				4956C4402EC4522D00E649D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4956C4442EC4522D00E649D6 /* StreetBeats */,
+			);
+			name = StreetBeats;
+			packageProductDependencies = (
+				49F3CD4A2EC579F000BD3621 /* FirebaseAuth */,
+				49F3CD4C2EC579F000BD3621 /* FirebaseFirestore */,
+				49F3CD4E2EC579F000BD3621 /* FirebaseStorage */,
+				49F3CD512EC57A6400BD3621 /* StripePaymentSheet */,
+			);
+			productName = StreetBeats;
+			productReference = 4956C4422EC4522D00E649D6 /* StreetBeats.app */;
+			productType = "com.apple.product-type.application";
+		};
+		49F3CCDE2EC4FC1A00BD3621 /* StreetBeatsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49F3CCE72EC4FC1A00BD3621 /* Build configuration list for PBXNativeTarget "StreetBeatsTests" */;
+			buildPhases = (
+				49F3CCDB2EC4FC1A00BD3621 /* Sources */,
+				49F3CCDC2EC4FC1A00BD3621 /* Frameworks */,
+				49F3CCDD2EC4FC1A00BD3621 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				49F3CCE42EC4FC1A00BD3621 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				49F3CCE02EC4FC1A00BD3621 /* StreetBeatsTests */,
+			);
+			name = StreetBeatsTests;
+			packageProductDependencies = (
+			);
+			productName = StreetBeatsTests;
+			productReference = 49F3CCDF2EC4FC1A00BD3621 /* StreetBeatsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4956C43A2EC4522D00E649D6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					4956C4412EC4522D00E649D6 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					49F3CCDE2EC4FC1A00BD3621 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 4956C4412EC4522D00E649D6;
+					};
+				};
+			};
+			buildConfigurationList = 4956C43D2EC4522D00E649D6 /* Build configuration list for PBXProject "StreetBeats" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4956C4392EC4522D00E649D6;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				49F3CD492EC579F000BD3621 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				49F3CD502EC57A6400BD3621 /* XCRemoteSwiftPackageReference "stripe-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4956C4432EC4522D00E649D6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4956C4412EC4522D00E649D6 /* StreetBeats */,
+				49F3CCDE2EC4FC1A00BD3621 /* StreetBeatsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4956C4402EC4522D00E649D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49F3CCDD2EC4FC1A00BD3621 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4956C43E2EC4522D00E649D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49F3CCDB2EC4FC1A00BD3621 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		49F3CCE42EC4FC1A00BD3621 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4956C4412EC4522D00E649D6 /* StreetBeats */;
+			targetProxy = 49F3CCE32EC4FC1A00BD3621 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4956C44B2EC4522E00E649D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8J6J4UHT2P;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4956C44C2EC4522E00E649D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8J6J4UHT2P;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4956C44E2EC4522E00E649D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8J6J4UHT2P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "StreetBeats needs access to your camera to take a profile photo.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "StreetBeats uses your location to show your performance on the map for listeners to find you, and to help you discover nearby live performers. Background location keeps your performance visible or helps you find music even when the app is minimized.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "StreetBeats needs your location to keep your performance visible on the map during your GoLive session and to notify you of nearby performances.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "StreetBeats needs your location to show your performance on the map, help nearby listeners find you, and discover live street performers in your area.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "StreetBeats needs access to your photo library to select a profile photo.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "(location)";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = streetBeats.StreetBeats;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4956C44F2EC4522E00E649D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8J6J4UHT2P;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "StreetBeats needs access to your camera to take a profile photo.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "StreetBeats uses your location to show your performance on the map for listeners to find you, and to help you discover nearby live performers. Background location keeps your performance visible or helps you find music even when the app is minimized.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "StreetBeats needs your location to keep your performance visible on the map during your GoLive session and to notify you of nearby performances.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "StreetBeats needs your location to show your performance on the map, help nearby listeners find you, and discover live street performers in your area.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "StreetBeats needs access to your photo library to select a profile photo.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = "(location)";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = streetBeats.StreetBeats;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		49F3CCE52EC4FC1A00BD3621 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8J6J4UHT2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = streetBeats.StreetBeatsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreetBeats.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreetBeats";
+			};
+			name = Debug;
+		};
+		49F3CCE62EC4FC1A00BD3621 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8J6J4UHT2P;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = streetBeats.StreetBeatsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/StreetBeats.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/StreetBeats";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4956C43D2EC4522D00E649D6 /* Build configuration list for PBXProject "StreetBeats" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4956C44B2EC4522E00E649D6 /* Debug */,
+				4956C44C2EC4522E00E649D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4956C44D2EC4522E00E649D6 /* Build configuration list for PBXNativeTarget "StreetBeats" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4956C44E2EC4522E00E649D6 /* Debug */,
+				4956C44F2EC4522E00E649D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		49F3CCE72EC4FC1A00BD3621 /* Build configuration list for PBXNativeTarget "StreetBeatsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49F3CCE52EC4FC1A00BD3621 /* Debug */,
+				49F3CCE62EC4FC1A00BD3621 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		49F3CD492EC579F000BD3621 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.5.0;
+			};
+		};
+		49F3CD502EC57A6400BD3621 /* XCRemoteSwiftPackageReference "stripe-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stripe/stripe-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 25.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		49F3CD4A2EC579F000BD3621 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49F3CD492EC579F000BD3621 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		49F3CD4C2EC579F000BD3621 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49F3CD492EC579F000BD3621 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		49F3CD4E2EC579F000BD3621 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49F3CD492EC579F000BD3621 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		49F3CD512EC57A6400BD3621 /* StripePaymentSheet */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49F3CD502EC57A6400BD3621 /* XCRemoteSwiftPackageReference "stripe-ios" */;
+			productName = StripePaymentSheet;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4956C43A2EC4522D00E649D6 /* Project object */;
+}

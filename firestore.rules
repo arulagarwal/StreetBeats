@@ -1,0 +1,84 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function to check if user owns the document
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+    
+    // Users collection
+    match /users/{userId} {
+      // Anyone can read public user profiles
+      allow read: if isAuthenticated();
+      
+      // Only the user can create their own profile
+      allow create: if isOwner(userId);
+      
+      // Users can update their own profile
+      // OR any authenticated user can update ONLY specific fields:
+      // - totalEarnings (for tips)
+      // - followerCount (for follow/unfollow)
+      allow update: if isOwner(userId) 
+        || (isAuthenticated() 
+            && (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['totalEarnings'])
+                || request.resource.data.diff(resource.data).affectedKeys().hasOnly(['followerCount'])));
+      
+      allow delete: if isOwner(userId);
+    }
+    
+    // Performances collection
+    match /performances/{performanceId} {
+      // Anyone authenticated can read performances
+      allow read: if isAuthenticated();
+      
+      // Only the performer can create their performance
+      allow create: if isAuthenticated() 
+        && request.resource.data.performerId == request.auth.uid;
+      
+      // Performer can update any field
+      // Other authenticated users can ONLY update totalTips OR viewerCount (for tipping and viewing)
+      allow update: if isAuthenticated() 
+        && (resource.data.performerId == request.auth.uid
+            || request.resource.data.diff(resource.data).affectedKeys().hasOnly(['totalTips'])
+            || request.resource.data.diff(resource.data).affectedKeys().hasOnly(['viewerCount']));
+      
+      allow delete: if isAuthenticated() 
+        && resource.data.performerId == request.auth.uid;
+    }
+    
+    // Tips collection
+    match /tips/{tipId} {
+      // Users can read tips they sent or received
+      allow read: if isAuthenticated() 
+        && (resource.data.senderId == request.auth.uid 
+            || resource.data.performerId == request.auth.uid);
+      
+      // Authenticated users can create tips where they are the sender
+      allow create: if isAuthenticated() 
+        && request.resource.data.senderId == request.auth.uid;
+      
+      allow update: if false;
+      allow delete: if false;
+    }
+    
+    // Follows collection
+    match /follows/{followId} {
+      // Anyone authenticated can read follows
+      allow read: if isAuthenticated();
+      
+      // Users can only create/delete their own follows
+      allow create: if isAuthenticated() 
+        && request.resource.data.followerId == request.auth.uid;
+      allow delete: if isAuthenticated() 
+        && resource.data.followerId == request.auth.uid;
+      allow update: if false;
+    }
+  }
+}
